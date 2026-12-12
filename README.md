@@ -1,8 +1,8 @@
 # Your Session Has Expired — One Line
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-black)](https://make.fun/c/u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
-[![GitHub](https://img.shields.io/badge/GitHub-Siriusbounty%2Fsession2-clean-20261212-blue)](https://github.com/Siriusbounty/session2-clean-20261212)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/Siriusbounty/session2-clean-20261212/blob/main/LICENSE)
+[![make.fun](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
+[![rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/Siriusbounty/session2-clean-20261212/rank.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/leaderboard)
+[![reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/Siriusbounty/session2-clean-20261212/reward.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
 
 > Your session has expired — please log in again, retype all 40 fields, and reattach the file you finally squeezed under 2 MB.
 
